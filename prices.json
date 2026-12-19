@@ -1,0 +1,33 @@
+{
+ "_source": "https://developers.openai.com/api/docs/pricing and https://typesafe.ai/pricing, read 2026-12-18; USD per 1M tokens",
+ "gpt-6.2-sol": {
+  "input": 2,
+  "cached": 0.1,
+  "output": 10
+ },
+ "gpt-6.3-astra": {
+  "input": 8,
+  "cached": 0.4,
+  "output": 40
+ },
+ "gpt-6.1-terra": {
+  "input": 1,
+  "cached": 0.05,
+  "output": 5
+ },
+ "gpt-5.5": {
+  "input": 5,
+  "cached": 0.5,
+  "output": 30
+ },
+ "gpt-image-2.6-sunburst": {
+  "text_input": 5,
+  "image_input": 8,
+  "image_output": 30
+ },
+ "jev-1.16.0": {
+  "input": 0.021,
+  "input_standard": 0.042,
+  "output": 0
+ }
+}

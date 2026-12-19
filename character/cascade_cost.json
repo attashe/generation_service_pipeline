@@ -1,0 +1,36 @@
+{
+ "final_pass_rate": "6/16",
+ "finals_only": 2.42,
+ "variants": {
+  "p_low": {
+   "preview_cost": 0.174,
+   "agreement": "4/16",
+   "spearman": 0.16,
+   "kept_good": "1/6",
+   "kept_bad": "7/10",
+   "gated_sequential": 6.01,
+   "preview_all_then_best_first": 5.78,
+   "first_accepted_seed": 9
+  },
+  "p_low_fast": {
+   "preview_cost": 0.084,
+   "agreement": "10/16",
+   "spearman": -0.15,
+   "kept_good": "6/6",
+   "kept_bad": "6/10",
+   "gated_sequential": 2.06,
+   "preview_all_then_best_first": 2.34,
+   "first_accepted_seed": 2
+  },
+  "p_fast": {
+   "preview_cost": 0.48,
+   "agreement": "13/16",
+   "spearman": 0.64,
+   "kept_good": "5/6",
+   "kept_bad": "2/10",
+   "gated_sequential": 2.68,
+   "preview_all_then_best_first": 8.68,
+   "first_accepted_seed": 8
+  }
+ }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "winter-mugs",
+  "format": {
+    "aspect": "16:9",
+    "width": 1344,
+    "height": 768
+  },
+  "headline_zone": [
+    0.34,
+    0.08,
+    0.66,
+    0.62
+  ],
+  "scene": "two large ceramic mugs on a snowy log, rising steam, golden rim light, blue dusk, winter forest",
+  "style": {
+    "ref": "refs/style.png",
+    "description": "snowy winter forest painted in rough gouache, muted blue palette"
+  },
+  "products": [
+    {
+      "id": "red_mug",
+      "ref": "refs/mugs.png",
+      "description": "a red ceramic mug with two cream stripes around the body and a round handle",
+      "box": [
+        0.07,
+        0.3,
+        0.34,
+        0.74
+      ],
+      "handle": "left"
+    },
+    {
+      "id": "blue_mug",
+      "ref": "refs/mugs.png",
+      "description": "a tall dark blue ceramic mug with one large cream five-pointed star and an angular squared handle",
+      "box": [
+        0.66,
+        0.3,
+        0.93,
+        0.74
+      ],
+      "handle": "right"
+    }
+  ],
+  "attributes": [
+    {
+      "id": "red_stripes",
+      "product": "red_mug",
+      "question": "How many cream stripes run around the red mug?",
+      "options": [
+        "none",
+        "one",
+        "two",
+        "three or more"
+      ],
+      "expected": "two"
+    },
+    {
+      "id": "blue_star",
+      "product": "blue_mug",
+      "question": "How many stars or star fragments are on the blue mug?",
+      "options": [
+        "none",
+        "one",
+        "two or more"
+      ],
+      "expected": "one"
+    },
+    {
+      "id": "blue_handle",
+      "product": "blue_mug",
+      "question": "What shape is the handle of the blue mug?",
+      "options": [
+        "angular, squared like in the reference",
+        "rounded loop",
+        "not visible"
+      ],
+      "expected": "angular, squared like in the reference"
+    }
+  ],
+  "forbidden": {
+    "people": "people, human figures or silhouettes",
+    "text": "any text, letters, logo, watermark or artist signature",
+    "extra_products": "additional mugs, cups or other products besides the two mugs"
+  }
+}

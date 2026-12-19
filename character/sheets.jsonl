@@ -1,0 +1,133 @@
+{"id": "p_low_fast_1", "variant": "p_low_fast", "seed": 1, "port": 8188, "seconds": 0.5}
+{"id": "p_low_fast_2", "variant": "p_low_fast", "seed": 2, "port": 8188, "seconds": 34.4}
+{"id": "p_low_fast_3", "variant": "p_low_fast", "seed": 3, "port": 8188, "seconds": 34.4}
+{"id": "p_low_fast_4", "variant": "p_low_fast", "seed": 4, "port": 8188, "seconds": 34.5}
+{"id": "p_low_fast_5", "variant": "p_low_fast", "seed": 5, "port": 8188, "seconds": 34.0}
+{"id": "p_low_fast_6", "variant": "p_low_fast", "seed": 6, "port": 8188, "seconds": 33.8}
+{"id": "p_low_1", "variant": "p_low", "seed": 1, "port": 8188, "seconds": 110.8}
+{"id": "p_low_2", "variant": "p_low", "seed": 2, "port": 8188, "seconds": 65.9}
+{"id": "p_low_3", "variant": "p_low", "seed": 3, "port": 8188, "seconds": 65.1}
+{"id": "p_low_4", "variant": "p_low", "seed": 4, "port": 8188, "seconds": 65.1}
+{"id": "p_low_5", "variant": "p_low", "seed": 5, "port": 8188, "seconds": 64.8}
+{"id": "p_low_6", "variant": "p_low", "seed": 6, "port": 8188, "seconds": 65.4}
+{"id": "final_1", "variant": "final", "seed": 1, "port": 8189, "seconds": 121.1}
+{"id": "p_fast_1", "variant": "p_fast", "seed": 1, "port": 8188, "seconds": 207.7}
+{"id": "final_2", "variant": "final", "seed": 2, "port": 8189, "seconds": 110.8}
+{"id": "final_3", "variant": "final", "seed": 3, "port": 8189, "seconds": 110.7}
+{"id": "p_fast_2", "variant": "p_fast", "seed": 2, "port": 8188, "seconds": 208.0}
+{"id": "final_4", "variant": "final", "seed": 4, "port": 8189, "seconds": 110.5}
+{"id": "final_5", "variant": "final", "seed": 5, "port": 8189, "seconds": 110.5}
+{"id": "p_fast_3", "variant": "p_fast", "seed": 3, "port": 8188, "seconds": 207.5}
+{"id": "final_6", "variant": "final", "seed": 6, "port": 8189, "seconds": 110.5}
+{"id": "p_low_1_5090", "variant": "p_low", "seed": 1, "port": 8189, "seconds": 21.6}
+{"id": "p_low_2_5090", "variant": "p_low", "seed": 2, "port": 8189, "seconds": 21.5}
+{"id": "p_fast_4", "variant": "p_fast", "seed": 4, "port": 8188, "seconds": 208.0}
+{"id": "p_fast_1_5090", "variant": "p_fast", "seed": 1, "port": 8189, "seconds": 62.8}
+{"id": "p_fast_2_5090", "variant": "p_fast", "seed": 2, "port": 8189, "seconds": 63.1}
+{"id": "p_fast_5", "variant": "p_fast", "seed": 5, "port": 8188, "seconds": 207.0}
+{"id": "p_fast_6", "variant": "p_fast", "seed": 6, "port": 8188, "seconds": 205.6}
+{"id": "p_int8_1", "variant": "p_int8", "seed": 1, "port": 8188, "seconds": 259.4}
+{"id": "v2_p_low_1", "variant": "p_low", "seed": 1, "prompt": "v2", "port": 8189, "seconds": 26.6}
+{"id": "v2_p_low_2", "variant": "p_low", "seed": 2, "prompt": "v2", "port": 8189, "seconds": 21.5}
+{"id": "v2_p_low_3", "variant": "p_low", "seed": 3, "prompt": "v2", "port": 8189, "seconds": 21.7}
+{"id": "v2_p_low_4", "variant": "p_low", "seed": 4, "prompt": "v2", "port": 8189, "seconds": 21.8}
+{"id": "v2_p_low_5", "variant": "p_low", "seed": 5, "prompt": "v2", "port": 8189, "seconds": 22.1}
+{"id": "p_int8_2", "variant": "p_int8", "seed": 2, "port": 8188, "seconds": 256.6}
+{"id": "v2_p_low_6", "variant": "p_low", "seed": 6, "prompt": "v2", "port": 8189, "seconds": 22.0}
+{"id": "v2_p_low_7", "variant": "p_low", "seed": 7, "prompt": "v2", "port": 8189, "seconds": 21.5}
+{"id": "v2_p_low_8", "variant": "p_low", "seed": 8, "prompt": "v2", "port": 8189, "seconds": 21.6}
+{"id": "v2_p_low_9", "variant": "p_low", "seed": 9, "prompt": "v2", "port": 8189, "seconds": 22.2}
+{"id": "v2_p_low_10", "variant": "p_low", "seed": 10, "prompt": "v2", "port": 8189, "seconds": 21.8}
+{"id": "v2_p_low_11", "variant": "p_low", "seed": 11, "prompt": "v2", "port": 8189, "seconds": 21.6}
+{"id": "v2_p_low_12", "variant": "p_low", "seed": 12, "prompt": "v2", "port": 8189, "seconds": 21.5}
+{"id": "v2_p_low_13", "variant": "p_low", "seed": 13, "prompt": "v2", "port": 8189, "seconds": 21.5}
+{"id": "v2_p_low_14", "variant": "p_low", "seed": 14, "prompt": "v2", "port": 8189, "seconds": 21.8}
+{"id": "v2_p_low_15", "variant": "p_low", "seed": 15, "prompt": "v2", "port": 8189, "seconds": 22.1}
+{"id": "v2_p_low_16", "variant": "p_low", "seed": 16, "prompt": "v2", "port": 8189, "seconds": 21.9}
+{"id": "p_int8_3", "variant": "p_int8", "seed": 3, "port": 8188, "seconds": 261.5}
+{"id": "v2_p_low_fast_1", "variant": "p_low_fast", "seed": 1, "prompt": "v2", "port": 8188, "seconds": 279.1}
+{"id": "v2_p_fast_1", "variant": "p_fast", "seed": 1, "prompt": "v2", "port": 8189, "seconds": 62.9}
+{"id": "v2_p_fast_2", "variant": "p_fast", "seed": 2, "prompt": "v2", "port": 8189, "seconds": 63.1}
+{"id": "v2_p_fast_3", "variant": "p_fast", "seed": 3, "prompt": "v2", "port": 8189, "seconds": 63.0}
+{"id": "v2_p_fast_4", "variant": "p_fast", "seed": 4, "prompt": "v2", "port": 8189, "seconds": 62.7}
+{"id": "v2_p_fast_5", "variant": "p_fast", "seed": 5, "prompt": "v2", "port": 8189, "seconds": 63.6}
+{"id": "v2_p_fast_6", "variant": "p_fast", "seed": 6, "prompt": "v2", "port": 8189, "seconds": 62.7}
+{"id": "v2_p_fast_7", "variant": "p_fast", "seed": 7, "prompt": "v2", "port": 8189, "seconds": 63.1}
+{"id": "v2_p_fast_8", "variant": "p_fast", "seed": 8, "prompt": "v2", "port": 8189, "seconds": 63.4}
+{"id": "v2_p_fast_9", "variant": "p_fast", "seed": 9, "prompt": "v2", "port": 8189, "seconds": 63.1}
+{"id": "v2_p_fast_10", "variant": "p_fast", "seed": 10, "prompt": "v2", "port": 8189, "seconds": 62.9}
+{"id": "v2_p_fast_11", "variant": "p_fast", "seed": 11, "prompt": "v2", "port": 8189, "seconds": 62.7}
+{"id": "v2_p_low_fast_2", "variant": "p_low_fast", "seed": 2, "prompt": "v2", "port": 8188, "seconds": 57.6}
+{"id": "v2_p_fast_12", "variant": "p_fast", "seed": 12, "prompt": "v2", "port": 8189, "seconds": 62.6}
+{"id": "v2_p_low_fast_3", "variant": "p_low_fast", "seed": 3, "prompt": "v2", "port": 8188, "seconds": 36.4}
+{"id": "v2_p_low_fast_4", "variant": "p_low_fast", "seed": 4, "prompt": "v2", "port": 8188, "seconds": 36.3}
+{"id": "v2_p_fast_13", "variant": "p_fast", "seed": 13, "prompt": "v2", "port": 8189, "seconds": 62.3}
+{"id": "v2_p_low_fast_5", "variant": "p_low_fast", "seed": 5, "prompt": "v2", "port": 8188, "seconds": 36.2}
+{"id": "v2_p_fast_14", "variant": "p_fast", "seed": 14, "prompt": "v2", "port": 8189, "seconds": 62.4}
+{"id": "v2_p_low_fast_6", "variant": "p_low_fast", "seed": 6, "prompt": "v2", "port": 8188, "seconds": 36.2}
+{"id": "v2_p_low_fast_7", "variant": "p_low_fast", "seed": 7, "prompt": "v2", "port": 8188, "seconds": 36.6}
+{"id": "v2_p_fast_15", "variant": "p_fast", "seed": 15, "prompt": "v2", "port": 8189, "seconds": 62.4}
+{"id": "v2_p_low_fast_8", "variant": "p_low_fast", "seed": 8, "prompt": "v2", "port": 8188, "seconds": 36.5}
+{"id": "v2_p_low_fast_9", "variant": "p_low_fast", "seed": 9, "prompt": "v2", "port": 8188, "seconds": 36.5}
+{"id": "v2_p_fast_16", "variant": "p_fast", "seed": 16, "prompt": "v2", "port": 8189, "seconds": 62.1}
+{"id": "v2_p_low_fast_10", "variant": "p_low_fast", "seed": 10, "prompt": "v2", "port": 8188, "seconds": 35.7}
+{"id": "v2_p_low_fast_11", "variant": "p_low_fast", "seed": 11, "prompt": "v2", "port": 8188, "seconds": 36.5}
+{"id": "v2_p_low_fast_12", "variant": "p_low_fast", "seed": 12, "prompt": "v2", "port": 8188, "seconds": 36.5}
+{"id": "v2_final_1", "variant": "final", "seed": 1, "prompt": "v2", "port": 8189, "seconds": 109.3}
+{"id": "v2_p_low_fast_13", "variant": "p_low_fast", "seed": 13, "prompt": "v2", "port": 8188, "seconds": 36.4}
+{"id": "v2_p_low_fast_14", "variant": "p_low_fast", "seed": 14, "prompt": "v2", "port": 8188, "seconds": 36.4}
+{"id": "v2_p_low_fast_15", "variant": "p_low_fast", "seed": 15, "prompt": "v2", "port": 8188, "seconds": 36.4}
+{"id": "v2_final_2", "variant": "final", "seed": 2, "prompt": "v2", "port": 8189, "seconds": 109.3}
+{"id": "v2_p_low_fast_16", "variant": "p_low_fast", "seed": 16, "prompt": "v2", "port": 8188, "seconds": 36.4}
+{"id": "v2_final_3", "variant": "final", "seed": 3, "prompt": "v2", "port": 8189, "seconds": 109.2}
+{"id": "v2_final_4", "variant": "final", "seed": 4, "prompt": "v2", "port": 8189, "seconds": 109.2}
+{"id": "v2_final_5", "variant": "final", "seed": 5, "prompt": "v2", "port": 8189, "seconds": 109.1}
+{"id": "v2_final_6", "variant": "final", "seed": 6, "prompt": "v2", "port": 8189, "seconds": 109.3}
+{"id": "v2_final_7", "variant": "final", "seed": 7, "prompt": "v2", "port": 8189, "seconds": 109.2}
+{"id": "v2_final_8", "variant": "final", "seed": 8, "prompt": "v2", "port": 8189, "seconds": 109.1}
+{"id": "v2_final_9", "variant": "final", "seed": 9, "prompt": "v2", "port": 8189, "seconds": 109.2}
+{"id": "v2_final_10", "variant": "final", "seed": 10, "prompt": "v2", "port": 8189, "seconds": 109.1}
+{"id": "v2_final_11", "variant": "final", "seed": 11, "prompt": "v2", "port": 8189, "seconds": 109.0}
+{"id": "v2_final_12", "variant": "final", "seed": 12, "prompt": "v2", "port": 8189, "seconds": 109.2}
+{"id": "v2_final_13", "variant": "final", "seed": 13, "prompt": "v2", "port": 8189, "seconds": 109.1}
+{"id": "v2_final_14", "variant": "final", "seed": 14, "prompt": "v2", "port": 8189, "seconds": 109.1}
+{"id": "v2_final_15", "variant": "final", "seed": 15, "prompt": "v2", "port": 8189, "seconds": 109.1}
+{"id": "v2_final_16", "variant": "final", "seed": 16, "prompt": "v2", "port": 8189, "seconds": 109.1}
+{"id": "v2_refine50_1", "variant": "v2_refine50", "seed": 1, "prompt": "v2", "port": 8189, "seconds": 118.6}
+{"id": "v2_refine50_2", "variant": "v2_refine50", "seed": 2, "prompt": "v2", "port": 8189, "seconds": 109.6}
+{"id": "v2_refine50_3", "variant": "v2_refine50", "seed": 3, "prompt": "v2", "port": 8189, "seconds": 109.5}
+{"id": "v2_refine50_4", "variant": "v2_refine50", "seed": 4, "prompt": "v2", "port": 8189, "seconds": 109.5}
+{"id": "v2_refine50_5", "variant": "v2_refine50", "seed": 5, "prompt": "v2", "port": 8189, "seconds": 109.7}
+{"id": "v2_refine50_6", "variant": "v2_refine50", "seed": 6, "prompt": "v2", "port": 8189, "seconds": 109.4}
+{"id": "v2_refine50_7", "variant": "v2_refine50", "seed": 7, "prompt": "v2", "port": 8189, "seconds": 109.6}
+{"id": "v2_refine50_8", "variant": "v2_refine50", "seed": 8, "prompt": "v2", "port": 8189, "seconds": 109.9}
+{"id": "v2_refine50_9", "variant": "v2_refine50", "seed": 9, "prompt": "v2", "port": 8189, "seconds": 109.6}
+{"id": "v2_refine50_10", "variant": "v2_refine50", "seed": 10, "prompt": "v2", "port": 8189, "seconds": 109.7}
+{"id": "v2_refine50_11", "variant": "v2_refine50", "seed": 11, "prompt": "v2", "port": 8189, "seconds": 109.5}
+{"id": "v2_refine50_12", "variant": "v2_refine50", "seed": 12, "prompt": "v2", "port": 8189, "seconds": 109.5}
+{"id": "v2_refine50_13", "variant": "v2_refine50", "seed": 13, "prompt": "v2", "port": 8189, "seconds": 109.6}
+{"id": "v2_refine50_14", "variant": "v2_refine50", "seed": 14, "prompt": "v2", "port": 8189, "seconds": 109.5}
+{"id": "v2_refine50_15", "variant": "v2_refine50", "seed": 15, "prompt": "v2", "port": 8189, "seconds": 109.5}
+{"id": "v2_refine50_16", "variant": "v2_refine50", "seed": 16, "prompt": "v2", "port": 8189, "seconds": 109.4}
+{"id": "v2_refine50s12_1", "variant": "v2_refine50s12", "seed": 1, "prompt": "v2", "port": 8189, "seconds": 67.6}
+{"id": "v2_refine50s12_2", "variant": "v2_refine50s12", "seed": 2, "prompt": "v2", "port": 8189, "seconds": 58.7}
+{"id": "v2_refine50s12_3", "variant": "v2_refine50s12", "seed": 3, "prompt": "v2", "port": 8189, "seconds": 58.7}
+{"id": "v2_refine50s12_4", "variant": "v2_refine50s12", "seed": 4, "prompt": "v2", "port": 8189, "seconds": 58.7}
+{"id": "v2_refine50s12_5", "variant": "v2_refine50s12", "seed": 5, "prompt": "v2", "port": 8189, "seconds": 58.7}
+{"id": "v2_refine50s12_6", "variant": "v2_refine50s12", "seed": 6, "prompt": "v2", "port": 8189, "seconds": 58.6}
+{"id": "v2_refine50s12_7", "variant": "v2_refine50s12", "seed": 7, "prompt": "v2", "port": 8189, "seconds": 58.7}
+{"id": "v2_refine50s12_8", "variant": "v2_refine50s12", "seed": 8, "prompt": "v2", "port": 8189, "seconds": 58.7}
+{"id": "v2_refine50s12_9", "variant": "v2_refine50s12", "seed": 9, "prompt": "v2", "port": 8189, "seconds": 58.7}
+{"id": "v2_refine50s12_10", "variant": "v2_refine50s12", "seed": 10, "prompt": "v2", "port": 8189, "seconds": 58.7}
+{"id": "v2_refine50s12_11", "variant": "v2_refine50s12", "seed": 11, "prompt": "v2", "port": 8189, "seconds": 58.7}
+{"id": "v2_refine50s12_12", "variant": "v2_refine50s12", "seed": 12, "prompt": "v2", "port": 8189, "seconds": 58.7}
+{"id": "v2_refine50s12_13", "variant": "v2_refine50s12", "seed": 13, "prompt": "v2", "port": 8189, "seconds": 58.7}
+{"id": "v2_refine50s12_14", "variant": "v2_refine50s12", "seed": 14, "prompt": "v2", "port": 8189, "seconds": 58.7}
+{"id": "v2_refine50s12_15", "variant": "v2_refine50s12", "seed": 15, "prompt": "v2", "port": 8189, "seconds": 58.7}
+{"id": "v2_refine50s12_16", "variant": "v2_refine50s12", "seed": 16, "prompt": "v2", "port": 8189, "seconds": 58.7}
+{"id": "v1_refine50s12_1", "variant": "v1_refine50s12", "seed": 1, "prompt": "v1", "port": 8189, "seconds": 67.1}
+{"id": "v1_refine50s12_2", "variant": "v1_refine50s12", "seed": 2, "prompt": "v1", "port": 8189, "seconds": 58.7}
+{"id": "v1_refine50s12_3", "variant": "v1_refine50s12", "seed": 3, "prompt": "v1", "port": 8189, "seconds": 58.9}
+{"id": "v1_refine50s12_4", "variant": "v1_refine50s12", "seed": 4, "prompt": "v1", "port": 8189, "seconds": 58.7}
+{"id": "v1_refine50s12_5", "variant": "v1_refine50s12", "seed": 5, "prompt": "v1", "port": 8189, "seconds": 58.7}
+{"id": "v1_refine50s12_6", "variant": "v1_refine50s12", "seed": 6, "prompt": "v1", "port": 8189, "seconds": 59.0}

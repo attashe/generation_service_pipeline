@@ -1,0 +1,42 @@
+{
+ "final": {
+  "tflops": 19655,
+  "layers": 32,
+  "dim": 4096,
+  "img_tokens": 24576,
+  "block_params_img": 218103808,
+  "share_of_final": 1.0
+ },
+ "p_int8": {
+  "tflops": 19655,
+  "layers": 32,
+  "dim": 4096,
+  "img_tokens": 24576,
+  "block_params_img": 218103808,
+  "share_of_final": 1.0
+ },
+ "p_fast": {
+  "tflops": 9434,
+  "layers": 32,
+  "dim": 4096,
+  "img_tokens": 24576,
+  "block_params_img": 218103808,
+  "share_of_final": 0.48
+ },
+ "p_low": {
+  "tflops": 3429,
+  "layers": 32,
+  "dim": 4096,
+  "img_tokens": 6144,
+  "block_params_img": 218103808,
+  "share_of_final": 0.174
+ },
+ "p_low_fast": {
+  "tflops": 1646,
+  "layers": 32,
+  "dim": 4096,
+  "img_tokens": 6144,
+  "block_params_img": 218103808,
+  "share_of_final": 0.084
+ }
+}

@@ -1,0 +1,373 @@
+{
+ "n_banners": 120,
+ "reviewed_by_human": 52,
+ "checks": {
+  "jev": {
+   "products_present": {
+    "n": 120,
+    "defects": 0,
+    "miss": 0,
+    "false_alarm": 0,
+    "unsure": 0,
+    "miss_rate": null,
+    "false_alarm_rate": 0.0
+   },
+   "layout": {
+    "n": 120,
+    "defects": 55,
+    "miss": 38,
+    "false_alarm": 0,
+    "unsure": 3,
+    "miss_rate": 0.691,
+    "false_alarm_rate": 0.0
+   },
+   "red_stripes": {
+    "n": 120,
+    "defects": 31,
+    "miss": 4,
+    "false_alarm": 0,
+    "unsure": 20,
+    "miss_rate": 0.129,
+    "false_alarm_rate": 0.0
+   },
+   "blue_star": {
+    "n": 120,
+    "defects": 0,
+    "miss": 0,
+    "false_alarm": 0,
+    "unsure": 0,
+    "miss_rate": null,
+    "false_alarm_rate": 0.0
+   },
+   "blue_handle": {
+    "n": 120,
+    "defects": 35,
+    "miss": 0,
+    "false_alarm": 1,
+    "unsure": 8,
+    "miss_rate": 0.0,
+    "false_alarm_rate": 0.012
+   },
+   "has_people": {
+    "n": 120,
+    "defects": 0,
+    "miss": 0,
+    "false_alarm": 0,
+    "unsure": 0,
+    "miss_rate": null,
+    "false_alarm_rate": 0.0
+   },
+   "has_text": {
+    "n": 120,
+    "defects": 19,
+    "miss": 0,
+    "false_alarm": 3,
+    "unsure": 3,
+    "miss_rate": 0.0,
+    "false_alarm_rate": 0.03
+   },
+   "has_extra_products": {
+    "n": 120,
+    "defects": 0,
+    "miss": 0,
+    "false_alarm": 0,
+    "unsure": 0,
+    "miss_rate": null,
+    "false_alarm_rate": 0.0
+   },
+   "malformed": {
+    "n": 120,
+    "defects": 1,
+    "miss": 0,
+    "false_alarm": 0,
+    "unsure": 4,
+    "miss_rate": 0.0,
+    "false_alarm_rate": 0.0
+   },
+   "headline_zone": {
+    "n": 120,
+    "defects": 62,
+    "miss": 0,
+    "false_alarm": 12,
+    "unsure": 46,
+    "miss_rate": 0.0,
+    "false_alarm_rate": 0.207
+   }
+  },
+  "gpt": {
+   "products_present": {
+    "n": 120,
+    "defects": 0,
+    "miss": 0,
+    "false_alarm": 0,
+    "unsure": 0,
+    "miss_rate": null,
+    "false_alarm_rate": 0.0
+   },
+   "layout": {
+    "n": 120,
+    "defects": 55,
+    "miss": 0,
+    "false_alarm": 30,
+    "unsure": 0,
+    "miss_rate": 0.0,
+    "false_alarm_rate": 0.462
+   },
+   "red_stripes": {
+    "n": 120,
+    "defects": 31,
+    "miss": 0,
+    "false_alarm": 0,
+    "unsure": 0,
+    "miss_rate": 0.0,
+    "false_alarm_rate": 0.0
+   },
+   "blue_star": {
+    "n": 120,
+    "defects": 0,
+    "miss": 0,
+    "false_alarm": 0,
+    "unsure": 0,
+    "miss_rate": null,
+    "false_alarm_rate": 0.0
+   },
+   "blue_handle": {
+    "n": 120,
+    "defects": 35,
+    "miss": 0,
+    "false_alarm": 0,
+    "unsure": 0,
+    "miss_rate": 0.0,
+    "false_alarm_rate": 0.0
+   },
+   "has_people": {
+    "n": 120,
+    "defects": 0,
+    "miss": 0,
+    "false_alarm": 0,
+    "unsure": 0,
+    "miss_rate": null,
+    "false_alarm_rate": 0.0
+   },
+   "has_text": {
+    "n": 120,
+    "defects": 19,
+    "miss": 1,
+    "false_alarm": 3,
+    "unsure": 0,
+    "miss_rate": 0.053,
+    "false_alarm_rate": 0.03
+   },
+   "has_extra_products": {
+    "n": 120,
+    "defects": 0,
+    "miss": 0,
+    "false_alarm": 0,
+    "unsure": 0,
+    "miss_rate": null,
+    "false_alarm_rate": 0.0
+   },
+   "malformed": {
+    "n": 120,
+    "defects": 1,
+    "miss": 0,
+    "false_alarm": 0,
+    "unsure": 0,
+    "miss_rate": 0.0,
+    "false_alarm_rate": 0.0
+   },
+   "headline_zone": {
+    "n": 120,
+    "defects": 62,
+    "miss": 2,
+    "false_alarm": 0,
+    "unsure": 0,
+    "miss_rate": 0.032,
+    "false_alarm_rate": 0.0
+   }
+  },
+  "detect": {
+   "products_present": {
+    "n": 120,
+    "defects": 0,
+    "miss": 0,
+    "false_alarm": 0,
+    "unsure": 0,
+    "miss_rate": null,
+    "false_alarm_rate": 0.0
+   },
+   "layout": {
+    "n": 120,
+    "defects": 55,
+    "miss": 3,
+    "false_alarm": 6,
+    "unsure": 0,
+    "miss_rate": 0.055,
+    "false_alarm_rate": 0.092
+   },
+   "red_stripes": {
+    "n": 120,
+    "defects": 31,
+    "miss": 3,
+    "false_alarm": 50,
+    "unsure": 0,
+    "miss_rate": 0.097,
+    "false_alarm_rate": 0.562
+   },
+   "blue_star": {
+    "n": 120,
+    "defects": 0,
+    "miss": 0,
+    "false_alarm": 41,
+    "unsure": 0,
+    "miss_rate": null,
+    "false_alarm_rate": 0.342
+   },
+   "has_people": {
+    "n": 120,
+    "defects": 0,
+    "miss": 0,
+    "false_alarm": 0,
+    "unsure": 0,
+    "miss_rate": null,
+    "false_alarm_rate": 0.0
+   },
+   "has_extra_products": {
+    "n": 120,
+    "defects": 0,
+    "miss": 0,
+    "false_alarm": 3,
+    "unsure": 0,
+    "miss_rate": null,
+    "false_alarm_rate": 0.025
+   }
+  },
+  "code": {
+   "layout": {
+    "n": 120,
+    "defects": 55,
+    "miss": 25,
+    "false_alarm": 0,
+    "unsure": 0,
+    "miss_rate": 0.455,
+    "false_alarm_rate": 0.0
+   },
+   "headline_zone": {
+    "n": 120,
+    "defects": 62,
+    "miss": 1,
+    "false_alarm": 5,
+    "unsure": 0,
+    "miss_rate": 0.016,
+    "false_alarm_rate": 0.086
+   }
+  }
+ },
+ "decisions": {
+  "jev": {
+   "reject->reject": 42,
+   "accept->accept": 46,
+   "reject->accept": 17,
+   "accept->reject": 2,
+   "accept->review": 5,
+   "reject->review": 8
+  },
+  "gpt": {
+   "reject->reject": 66,
+   "accept->reject": 21,
+   "accept->accept": 32,
+   "reject->accept": 1
+  }
+ },
+ "reference_decisions": {
+  "reject": 67,
+  "accept": 53
+ },
+ "calibration": {
+  "jev": {
+   "0.7": {
+    "n": 89,
+    "accuracy": 0.629
+   },
+   "0.9": {
+    "n": 196,
+    "accuracy": 0.75
+   },
+   "0.97": {
+    "n": 364,
+    "accuracy": 0.978
+   },
+   "1.01": {
+    "n": 551,
+    "accuracy": 1.0
+   }
+  },
+  "gpt": {
+   "0.9": {
+    "n": 28,
+    "accuracy": 0.893
+   },
+   "0.97": {
+    "n": 76,
+    "accuracy": 0.908
+   },
+   "1.01": {
+    "n": 1096,
+    "accuracy": 0.976
+   }
+  }
+ },
+ "latency": {
+  "jev": 0.18659377098083496,
+  "gpt": 3.2319416999816895
+ },
+ "cost_per_banner": {
+  "jev": 0.000107,
+  "gpt": 0.006788,
+  "panel": 0.0783
+ },
+ "generators": {
+  "flux_base": {
+   "n": 20,
+   "accepted": 0,
+   "review": 0,
+   "median_seconds": 54.59,
+   "api_cost_per_image": null
+  },
+  "klein9b": {
+   "n": 20,
+   "accepted": 10,
+   "review": 0,
+   "median_seconds": 6.03,
+   "api_cost_per_image": null
+  },
+  "gpt_image": {
+   "n": 20,
+   "accepted": 20,
+   "review": 0,
+   "median_seconds": 19.34,
+   "api_cost_per_image": 0.0489
+  },
+  "flux_regions": {
+   "n": 20,
+   "accepted": 0,
+   "review": 0,
+   "median_seconds": 20.19,
+   "api_cost_per_image": null
+  },
+  "ideogram46": {
+   "n": 20,
+   "accepted": 9,
+   "review": 0,
+   "median_seconds": 8.58,
+   "api_cost_per_image": null
+  },
+  "qwen21": {
+   "n": 20,
+   "accepted": 14,
+   "review": 0,
+   "median_seconds": 37.76,
+   "api_cost_per_image": null
+  }
+ }
+}

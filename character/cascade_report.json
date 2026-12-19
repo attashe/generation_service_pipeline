@@ -1,0 +1,921 @@
+{
+ "seconds_median": {
+  "final@5090": 109.2,
+  "p_fast@3090": 207.7,
+  "p_fast@5090": 62.9,
+  "p_int8@3090": 259.4,
+  "p_low@3090": 65.4,
+  "p_low@5090": 21.8,
+  "p_low_fast@3090": 34.4,
+  "v1_refine50s12@5090": 58.9,
+  "v2_refine50@5090": 109.6,
+  "v2_refine50s12@5090": 58.7
+ },
+ "prompts": {
+  "v1": {
+   "final": {
+    "1": {
+     "score": 0.8711111111111111,
+     "verdict": "fail",
+     "fails": [
+      "portrait_2_expr",
+      "portrait_3_expr"
+     ]
+    },
+    "2": {
+     "score": 0.9129629629629629,
+     "verdict": "pass",
+     "fails": []
+    },
+    "3": {
+     "score": 0.862962962962963,
+     "verdict": "fail",
+     "fails": [
+      "portrait_2_expr",
+      "portrait_3_expr"
+     ]
+    },
+    "4": {
+     "score": 0.8729629629629629,
+     "verdict": "fail",
+     "fails": [
+      "portrait_2_expr"
+     ]
+    },
+    "5": {
+     "score": 0.8392592592592593,
+     "verdict": "fail",
+     "fails": [
+      "text",
+      "portrait_2_expr",
+      "portrait_3_expr"
+     ]
+    },
+    "6": {
+     "score": 0.8711111111111111,
+     "verdict": "fail",
+     "fails": [
+      "portrait_2_expr"
+     ]
+    }
+   },
+   "variants": {
+    "p_low_fast": {
+     "seeds": 6,
+     "verdict_agreement": "4/6",
+     "spearman": 0.6,
+     "preview_best_seed": 2,
+     "final_best_seed": 2,
+     "final_score_of_preview_pick": 0.913,
+     "per_seed": {
+      "1": [
+       0.877,
+       "pass",
+       0.871,
+       "fail"
+      ],
+      "2": [
+       0.912,
+       "pass",
+       0.913,
+       "pass"
+      ],
+      "3": [
+       0.836,
+       "fail",
+       0.863,
+       "fail"
+      ],
+      "4": [
+       0.891,
+       "pass",
+       0.873,
+       "fail"
+      ],
+      "5": [
+       0.85,
+       "fail",
+       0.839,
+       "fail"
+      ],
+      "6": [
+       0.82,
+       "fail",
+       0.871,
+       "fail"
+      ]
+     }
+    },
+    "p_low": {
+     "seeds": 6,
+     "verdict_agreement": "2/6",
+     "spearman": 0.1428571428571429,
+     "preview_best_seed": 2,
+     "final_best_seed": 2,
+     "final_score_of_preview_pick": 0.913,
+     "per_seed": {
+      "1": [
+       0.912,
+       "pass",
+       0.871,
+       "fail"
+      ],
+      "2": [
+       0.925,
+       "pass",
+       0.913,
+       "pass"
+      ],
+      "3": [
+       0.909,
+       "pass",
+       0.863,
+       "fail"
+      ],
+      "4": [
+       0.906,
+       "pass",
+       0.873,
+       "fail"
+      ],
+      "5": [
+       0.907,
+       "pass",
+       0.839,
+       "fail"
+      ],
+      "6": [
+       0.857,
+       "fail",
+       0.871,
+       "fail"
+      ]
+     }
+    },
+    "p_fast": {
+     "seeds": 6,
+     "verdict_agreement": "4/6",
+     "spearman": 0.6,
+     "preview_best_seed": 4,
+     "final_best_seed": 2,
+     "final_score_of_preview_pick": 0.873,
+     "per_seed": {
+      "1": [
+       0.873,
+       "fail",
+       0.871,
+       "fail"
+      ],
+      "2": [
+       0.907,
+       "pass",
+       0.913,
+       "pass"
+      ],
+      "3": [
+       0.877,
+       "fail",
+       0.863,
+       "fail"
+      ],
+      "4": [
+       0.929,
+       "pass",
+       0.873,
+       "fail"
+      ],
+      "5": [
+       0.888,
+       "fail",
+       0.839,
+       "fail"
+      ],
+      "6": [
+       0.909,
+       "pass",
+       0.871,
+       "fail"
+      ]
+     }
+    },
+    "p_int8": {
+     "seeds": 3,
+     "verdict_agreement": "1/3",
+     "spearman": -0.5,
+     "preview_best_seed": 1,
+     "final_best_seed": 2,
+     "final_score_of_preview_pick": 0.871,
+     "per_seed": {
+      "1": [
+       0.911,
+       "pass",
+       0.871,
+       "fail"
+      ],
+      "2": [
+       0.853,
+       "fail",
+       0.913,
+       "pass"
+      ],
+      "3": [
+       0.86,
+       "fail",
+       0.863,
+       "fail"
+      ]
+     }
+    },
+    "v1_refine50s12": {
+     "seeds": 6,
+     "verdict_agreement": "3/6",
+     "spearman": 0.2571428571428571,
+     "preview_best_seed": 2,
+     "final_best_seed": 2,
+     "final_score_of_preview_pick": 0.913,
+     "per_seed": {
+      "1": [
+       0.918,
+       "pass",
+       0.871,
+       "fail"
+      ],
+      "2": [
+       0.923,
+       "pass",
+       0.913,
+       "pass"
+      ],
+      "3": [
+       0.853,
+       "fail",
+       0.863,
+       "fail"
+      ],
+      "4": [
+       0.889,
+       "pass",
+       0.873,
+       "fail"
+      ],
+      "5": [
+       0.901,
+       "pass",
+       0.839,
+       "fail"
+      ],
+      "6": [
+       0.851,
+       "fail",
+       0.871,
+       "fail"
+      ]
+     }
+    }
+   }
+  },
+  "v2": {
+   "final": {
+    "1": {
+     "score": 0.8707407407407407,
+     "verdict": "fail",
+     "fails": [
+      "portrait_2_expr"
+     ]
+    },
+    "2": {
+     "score": 0.9318518518518518,
+     "verdict": "pass",
+     "fails": []
+    },
+    "3": {
+     "score": 0.8637037037037038,
+     "verdict": "fail",
+     "fails": [
+      "portrait_2_expr",
+      "portrait_3_expr"
+     ]
+    },
+    "4": {
+     "score": 0.8851851851851852,
+     "verdict": "fail",
+     "fails": [
+      "portrait_2_expr"
+     ]
+    },
+    "5": {
+     "score": 0.8425925925925926,
+     "verdict": "fail",
+     "fails": [
+      "text",
+      "portrait_2_expr",
+      "portrait_3_expr"
+     ]
+    },
+    "6": {
+     "score": 0.8888888888888888,
+     "verdict": "fail",
+     "fails": [
+      "portrait_2_expr"
+     ]
+    },
+    "7": {
+     "score": 0.9255555555555555,
+     "verdict": "pass",
+     "fails": []
+    },
+    "8": {
+     "score": 0.9225925925925926,
+     "verdict": "pass",
+     "fails": []
+    },
+    "9": {
+     "score": 0.9203703703703703,
+     "verdict": "pass",
+     "fails": []
+    },
+    "10": {
+     "score": 0.8422222222222222,
+     "verdict": "fail",
+     "fails": [
+      "portrait_2_expr",
+      "portrait_3_expr"
+     ]
+    },
+    "11": {
+     "score": 0.86,
+     "verdict": "fail",
+     "fails": [
+      "portrait_2_expr",
+      "portrait_3_expr"
+     ]
+    },
+    "12": {
+     "score": 0.8911111111111111,
+     "verdict": "fail",
+     "fails": [
+      "portrait_2_expr"
+     ]
+    },
+    "13": {
+     "score": 0.8844444444444444,
+     "verdict": "fail",
+     "fails": [
+      "portrait_2_expr"
+     ]
+    },
+    "14": {
+     "score": 0.9288888888888889,
+     "verdict": "pass",
+     "fails": []
+    },
+    "15": {
+     "score": 0.92,
+     "verdict": "pass",
+     "fails": []
+    },
+    "16": {
+     "score": 0.8229629629629629,
+     "verdict": "fail",
+     "fails": [
+      "portrait_1_expr",
+      "portrait_2_expr",
+      "portrait_3_expr"
+     ]
+    }
+   },
+   "variants": {
+    "p_low": {
+     "seeds": 16,
+     "verdict_agreement": "4/16",
+     "spearman": 0.15588235294117647,
+     "preview_best_seed": 6,
+     "final_best_seed": 2,
+     "final_score_of_preview_pick": 0.889,
+     "per_seed": {
+      "1": [
+       0.884,
+       "fail",
+       0.871,
+       "fail"
+      ],
+      "2": [
+       0.899,
+       "fail",
+       0.932,
+       "pass"
+      ],
+      "3": [
+       0.886,
+       "pass",
+       0.864,
+       "fail"
+      ],
+      "4": [
+       0.854,
+       "fail",
+       0.885,
+       "fail"
+      ],
+      "5": [
+       0.915,
+       "pass",
+       0.843,
+       "fail"
+      ],
+      "6": [
+       0.926,
+       "pass",
+       0.889,
+       "fail"
+      ],
+      "7": [
+       0.864,
+       "fail",
+       0.926,
+       "pass"
+      ],
+      "8": [
+       0.891,
+       "fail",
+       0.923,
+       "pass"
+      ],
+      "9": [
+       0.919,
+       "pass",
+       0.92,
+       "pass"
+      ],
+      "10": [
+       0.916,
+       "pass",
+       0.842,
+       "fail"
+      ],
+      "11": [
+       0.805,
+       "fail",
+       0.86,
+       "fail"
+      ],
+      "12": [
+       0.902,
+       "pass",
+       0.891,
+       "fail"
+      ],
+      "13": [
+       0.921,
+       "pass",
+       0.884,
+       "fail"
+      ],
+      "14": [
+       0.917,
+       "fail",
+       0.929,
+       "pass"
+      ],
+      "15": [
+       0.881,
+       "fail",
+       0.92,
+       "pass"
+      ],
+      "16": [
+       0.868,
+       "pass",
+       0.823,
+       "fail"
+      ]
+     }
+    },
+    "p_low_fast": {
+     "seeds": 16,
+     "verdict_agreement": "10/16",
+     "spearman": -0.1470588235294117,
+     "preview_best_seed": 2,
+     "final_best_seed": 2,
+     "final_score_of_preview_pick": 0.932,
+     "per_seed": {
+      "1": [
+       0.904,
+       "pass",
+       0.871,
+       "fail"
+      ],
+      "2": [
+       0.919,
+       "pass",
+       0.932,
+       "pass"
+      ],
+      "3": [
+       0.84,
+       "fail",
+       0.864,
+       "fail"
+      ],
+      "4": [
+       0.891,
+       "pass",
+       0.885,
+       "fail"
+      ],
+      "5": [
+       0.896,
+       "pass",
+       0.843,
+       "fail"
+      ],
+      "6": [
+       0.816,
+       "fail",
+       0.889,
+       "fail"
+      ],
+      "7": [
+       0.885,
+       "pass",
+       0.926,
+       "pass"
+      ],
+      "8": [
+       0.891,
+       "pass",
+       0.923,
+       "pass"
+      ],
+      "9": [
+       0.879,
+       "pass",
+       0.92,
+       "pass"
+      ],
+      "10": [
+       0.909,
+       "pass",
+       0.842,
+       "fail"
+      ],
+      "11": [
+       0.838,
+       "fail",
+       0.86,
+       "fail"
+      ],
+      "12": [
+       0.863,
+       "fail",
+       0.891,
+       "fail"
+      ],
+      "13": [
+       0.907,
+       "pass",
+       0.884,
+       "fail"
+      ],
+      "14": [
+       0.877,
+       "pass",
+       0.929,
+       "pass"
+      ],
+      "15": [
+       0.902,
+       "pass",
+       0.92,
+       "pass"
+      ],
+      "16": [
+       0.913,
+       "pass",
+       0.823,
+       "fail"
+      ]
+     }
+    },
+    "p_fast": {
+     "seeds": 16,
+     "verdict_agreement": "13/16",
+     "spearman": 0.6441176470588235,
+     "preview_best_seed": 8,
+     "final_best_seed": 2,
+     "final_score_of_preview_pick": 0.923,
+     "per_seed": {
+      "1": [
+       0.929,
+       "pass",
+       0.871,
+       "fail"
+      ],
+      "2": [
+       0.93,
+       "pass",
+       0.932,
+       "pass"
+      ],
+      "3": [
+       0.886,
+       "fail",
+       0.864,
+       "fail"
+      ],
+      "4": [
+       0.892,
+       "fail",
+       0.885,
+       "fail"
+      ],
+      "5": [
+       0.854,
+       "fail",
+       0.843,
+       "fail"
+      ],
+      "6": [
+       0.866,
+       "fail",
+       0.889,
+       "fail"
+      ],
+      "7": [
+       0.907,
+       "pass",
+       0.926,
+       "pass"
+      ],
+      "8": [
+       0.938,
+       "pass",
+       0.923,
+       "pass"
+      ],
+      "9": [
+       0.889,
+       "fail",
+       0.92,
+       "pass"
+      ],
+      "10": [
+       0.872,
+       "fail",
+       0.842,
+       "fail"
+      ],
+      "11": [
+       0.864,
+       "fail",
+       0.86,
+       "fail"
+      ],
+      "12": [
+       0.915,
+       "pass",
+       0.891,
+       "fail"
+      ],
+      "13": [
+       0.834,
+       "fail",
+       0.884,
+       "fail"
+      ],
+      "14": [
+       0.932,
+       "pass",
+       0.929,
+       "pass"
+      ],
+      "15": [
+       0.923,
+       "pass",
+       0.92,
+       "pass"
+      ],
+      "16": [
+       0.896,
+       "fail",
+       0.823,
+       "fail"
+      ]
+     }
+    },
+    "v2_refine50": {
+     "seeds": 16,
+     "verdict_agreement": "7/16",
+     "spearman": 0.19117647058823528,
+     "preview_best_seed": 14,
+     "final_best_seed": 2,
+     "final_score_of_preview_pick": 0.929,
+     "per_seed": {
+      "1": [
+       0.928,
+       "pass",
+       0.871,
+       "fail"
+      ],
+      "2": [
+       0.924,
+       "pass",
+       0.932,
+       "pass"
+      ],
+      "3": [
+       0.848,
+       "fail",
+       0.864,
+       "fail"
+      ],
+      "4": [
+       0.919,
+       "pass",
+       0.885,
+       "fail"
+      ],
+      "5": [
+       0.92,
+       "pass",
+       0.843,
+       "fail"
+      ],
+      "6": [
+       0.881,
+       "fail",
+       0.889,
+       "fail"
+      ],
+      "7": [
+       0.856,
+       "fail",
+       0.926,
+       "pass"
+      ],
+      "8": [
+       0.911,
+       "pass",
+       0.923,
+       "pass"
+      ],
+      "9": [
+       0.898,
+       "pass",
+       0.92,
+       "pass"
+      ],
+      "10": [
+       0.924,
+       "pass",
+       0.842,
+       "fail"
+      ],
+      "11": [
+       0.807,
+       "fail",
+       0.86,
+       "fail"
+      ],
+      "12": [
+       0.909,
+       "pass",
+       0.891,
+       "fail"
+      ],
+      "13": [
+       0.922,
+       "pass",
+       0.884,
+       "fail"
+      ],
+      "14": [
+       0.931,
+       "pass",
+       0.929,
+       "pass"
+      ],
+      "15": [
+       0.89,
+       "fail",
+       0.92,
+       "pass"
+      ],
+      "16": [
+       0.889,
+       "pass",
+       0.823,
+       "fail"
+      ]
+     }
+    },
+    "v2_refine50s12": {
+     "seeds": 16,
+     "verdict_agreement": "9/16",
+     "spearman": 0.16176470588235292,
+     "preview_best_seed": 13,
+     "final_best_seed": 2,
+     "final_score_of_preview_pick": 0.884,
+     "per_seed": {
+      "1": [
+       0.89,
+       "fail",
+       0.871,
+       "fail"
+      ],
+      "2": [
+       0.924,
+       "pass",
+       0.932,
+       "pass"
+      ],
+      "3": [
+       0.853,
+       "fail",
+       0.864,
+       "fail"
+      ],
+      "4": [
+       0.917,
+       "pass",
+       0.885,
+       "fail"
+      ],
+      "5": [
+       0.928,
+       "pass",
+       0.843,
+       "fail"
+      ],
+      "6": [
+       0.883,
+       "fail",
+       0.889,
+       "fail"
+      ],
+      "7": [
+       0.843,
+       "fail",
+       0.926,
+       "pass"
+      ],
+      "8": [
+       0.911,
+       "pass",
+       0.923,
+       "pass"
+      ],
+      "9": [
+       0.894,
+       "pass",
+       0.92,
+       "pass"
+      ],
+      "10": [
+       0.914,
+       "pass",
+       0.842,
+       "fail"
+      ],
+      "11": [
+       0.801,
+       "fail",
+       0.86,
+       "fail"
+      ],
+      "12": [
+       0.907,
+       "pass",
+       0.891,
+       "fail"
+      ],
+      "13": [
+       0.934,
+       "pass",
+       0.884,
+       "fail"
+      ],
+      "14": [
+       0.921,
+       "pass",
+       0.929,
+       "pass"
+      ],
+      "15": [
+       0.89,
+       "fail",
+       0.92,
+       "pass"
+      ],
+      "16": [
+       0.888,
+       "fail",
+       0.823,
+       "fail"
+      ]
+     }
+    }
+   }
+  }
+ }
+}

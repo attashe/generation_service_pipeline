@@ -1,0 +1,292 @@
+{
+ "ltx": {
+  "median_seconds": {
+   "preview": 19.6,
+   "final": 57.0
+  },
+  "preview_share": 0.344,
+  "seeds": 10,
+  "final_verdicts": {
+   "pass": 6,
+   "review": 4,
+   "fail": 0
+  },
+  "preview_verdicts": {
+   "pass": 0,
+   "review": 9,
+   "fail": 1
+  },
+  "final_fails_caught_by_preview": "0/0",
+  "preview_rejected_ok_final": 1,
+  "gate_latency": 0.23,
+  "gate_tokens": 17237,
+  "per_seed": {
+   "1": {
+    "preview": [
+     0.894,
+     "review",
+     []
+    ],
+    "final": [
+     0.906,
+     "pass",
+     []
+    ]
+   },
+   "2": {
+    "preview": [
+     0.887,
+     "review",
+     []
+    ],
+    "final": [
+     0.909,
+     "pass",
+     []
+    ]
+   },
+   "3": {
+    "preview": [
+     0.816,
+     "fail",
+     [
+      "outfit_stable"
+     ]
+    ],
+    "final": [
+     0.901,
+     "pass",
+     []
+    ]
+   },
+   "4": {
+    "preview": [
+     0.874,
+     "review",
+     []
+    ],
+    "final": [
+     0.891,
+     "pass",
+     []
+    ]
+   },
+   "5": {
+    "preview": [
+     0.889,
+     "review",
+     []
+    ],
+    "final": [
+     0.905,
+     "pass",
+     []
+    ]
+   },
+   "6": {
+    "preview": [
+     0.885,
+     "review",
+     []
+    ],
+    "final": [
+     0.884,
+     "review",
+     []
+    ]
+   },
+   "7": {
+    "preview": [
+     0.884,
+     "review",
+     []
+    ],
+    "final": [
+     0.899,
+     "pass",
+     []
+    ]
+   },
+   "8": {
+    "preview": [
+     0.884,
+     "review",
+     []
+    ],
+    "final": [
+     0.887,
+     "review",
+     []
+    ]
+   },
+   "9": {
+    "preview": [
+     0.849,
+     "review",
+     []
+    ],
+    "final": [
+     0.873,
+     "review",
+     []
+    ]
+   },
+   "10": {
+    "preview": [
+     0.876,
+     "review",
+     []
+    ],
+    "final": [
+     0.881,
+     "review",
+     []
+    ]
+   }
+  }
+ },
+ "h3": {
+  "median_seconds": {
+   "preview": 15.2,
+   "final": 57.8
+  },
+  "preview_share": 0.263,
+  "seeds": 10,
+  "final_verdicts": {
+   "pass": 1,
+   "review": 9,
+   "fail": 0
+  },
+  "preview_verdicts": {
+   "pass": 1,
+   "review": 9,
+   "fail": 0
+  },
+  "final_fails_caught_by_preview": "0/0",
+  "preview_rejected_ok_final": 0,
+  "gate_latency": 0.23,
+  "gate_tokens": 17237,
+  "per_seed": {
+   "1": {
+    "preview": [
+     0.878,
+     "review",
+     []
+    ],
+    "final": [
+     0.876,
+     "review",
+     []
+    ]
+   },
+   "2": {
+    "preview": [
+     0.884,
+     "review",
+     []
+    ],
+    "final": [
+     0.896,
+     "review",
+     []
+    ]
+   },
+   "3": {
+    "preview": [
+     0.87,
+     "review",
+     []
+    ],
+    "final": [
+     0.907,
+     "review",
+     []
+    ]
+   },
+   "4": {
+    "preview": [
+     0.892,
+     "review",
+     []
+    ],
+    "final": [
+     0.863,
+     "review",
+     []
+    ]
+   },
+   "5": {
+    "preview": [
+     0.887,
+     "review",
+     []
+    ],
+    "final": [
+     0.901,
+     "review",
+     []
+    ]
+   },
+   "6": {
+    "preview": [
+     0.906,
+     "pass",
+     []
+    ],
+    "final": [
+     0.897,
+     "review",
+     []
+    ]
+   },
+   "7": {
+    "preview": [
+     0.866,
+     "review",
+     []
+    ],
+    "final": [
+     0.911,
+     "review",
+     []
+    ]
+   },
+   "8": {
+    "preview": [
+     0.889,
+     "review",
+     []
+    ],
+    "final": [
+     0.913,
+     "pass",
+     []
+    ]
+   },
+   "9": {
+    "preview": [
+     0.872,
+     "review",
+     []
+    ],
+    "final": [
+     0.899,
+     "review",
+     []
+    ]
+   },
+   "10": {
+    "preview": [
+     0.896,
+     "review",
+     []
+    ],
+    "final": [
+     0.906,
+     "review",
+     []
+    ]
+   }
+  }
+ }
+}

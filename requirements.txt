@@ -1,0 +1,9 @@
+requests
+pillow
+numpy
+scipy
+opencv-python
+onnxruntime
+ultralytics
+segment-anything
+torch

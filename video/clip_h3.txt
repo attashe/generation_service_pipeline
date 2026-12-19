@@ -1,0 +1,4 @@
+file 'shots/h3_walk_final_2.mp4'
+file 'shots/h3_sip_final_1.mp4'
+file 'shots/h3_face_final_1.mp4'
+file 'shots/h3_toast_final_1.mp4'

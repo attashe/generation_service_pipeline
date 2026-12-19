@@ -1,0 +1,106 @@
+<!doctype html><meta charset=utf-8><title>Product Fidelity Gate</title>
+<style>
+:root{--bg:#f6f5f0;--ink:#1d2228;--mut:#6b7280;--ok:#2e7d5b;--rev:#c48a12;--bad:#c8432b;--line:#e3e1d9}
+*{box-sizing:border-box}body{margin:0;font:14px Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+header{display:flex;align-items:center;gap:16px;padding:14px 22px;border-bottom:1px solid var(--line);background:#fff}
+h1{font-size:18px;margin:0}header .sub{color:var(--mut)}header .ctl{margin-left:auto;display:flex;gap:8px;align-items:center}
+select,input,button{font:inherit;padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:#fff}
+button{background:var(--ink);color:#fff;border:0;cursor:pointer}
+.top{display:grid;grid-template-columns:1fr 1.25fr;gap:16px;padding:16px 22px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.panel h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin:0 0 10px}
+#checks{display:flex;flex-wrap:wrap;gap:6px}.chk{padding:4px 8px;border-radius:5px;background:#f0efe9;font-size:12.5px}
+.chk.code{background:#e8eef5}
+.lane{display:grid;grid-template-columns:150px 1fr 330px;align-items:center;gap:12px;margin:10px 0}
+.lane b{font-size:14px}.lane small{color:var(--mut);display:block;font-size:12px}
+.bar{height:14px;background:#efeee8;border-radius:7px;overflow:hidden}.bar i{display:block;height:100%;width:0;transition:width .25s}
+#jevbar i{background:var(--ok)}#gptbar i{background:#7a7f87}.stat{font:13px/1.3 "DejaVu Sans Mono",monospace;color:#333}
+.cols{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;padding:0 22px 22px}
+.col h3{margin:0 0 10px;font-size:15px;display:flex;justify-content:space-between}
+.col.accept h3{color:var(--ok)}.col.review h3{color:var(--rev)}.col.reject h3{color:var(--bad)}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.card{background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;cursor:pointer;animation:in .35s ease}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1}}
+.thumb{position:relative;aspect-ratio:16/9;background:#ddd}.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.box{position:absolute;border:2px solid #fff;border-radius:3px;box-shadow:0 0 0 1px #0007}.box.red_mug{border-color:#ff6b57}.box.blue_mug{border-color:#7fb2ff}
+.zone{position:absolute;border:1.5px dashed #fffc;pointer-events:none}
+.meta{padding:6px 8px;font-size:12px;display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.tag{background:#fde8e6;color:#8f2412;border-radius:4px;padding:1px 6px}.tag.u{background:#fdf2d8;color:#7a5408}
+.tag.n{background:#eceae3;color:#555}.vd{margin-left:auto;display:flex;gap:4px;align-items:center;font-size:12px}
+.vd span{padding:1px 6px;border-radius:4px;color:#fff}.vd .accept{background:var(--ok)}.vd .review{background:var(--rev)}.vd .reject{background:var(--bad)}.vd .wait{background:#aaa}
+.vd .agree{color:var(--ok);font-weight:700;background:none;padding:0}.vd .dis{color:var(--bad);font-weight:700;background:none;padding:0}
+#incoming{display:flex;gap:8px;padding:0 22px 12px;overflow:hidden;height:70px}
+#incoming img{height:62px;border-radius:5px;opacity:.75}
+dialog{border:0;border-radius:12px;padding:0;max-width:1100px;width:92vw}dialog img{width:100%;display:block}
+dialog table{width:100%;border-collapse:collapse;font-size:13px}dialog td,dialog th{padding:5px 10px;border-bottom:1px solid var(--line);text-align:left}
+.f{color:var(--bad);font-weight:600}.p{color:var(--ok)}
+</style>
+<header><h1>Product Fidelity Gate</h1><span class=sub id=sub>brief: winter-mugs · checklist generated from the brief JSON</span>
+<div class=ctl><select id=src><option value=dataset>Generated set</option><option value=klein>Generate live (Klein 9B)</option></select>
+<input id=n type=number value=24 min=1 max=130 style="width:70px"><button id=go>Run</button></div></header>
+<div class=top>
+ <div class=panel><h2>Checklist from the brief</h2><div id=checks></div></div>
+ <div class=panel><h2>Same checklist, two evaluators</h2>
+  <div class=lane><div><b>Jev 1.16</b><small>typed evaluator + code checks</small></div><div class=bar id=jevbar><i></i></div><div class=stat id=jevstat>—</div></div>
+  <div class=lane><div><b>gpt-6.2-sol</b><small>general VLM, structured output</small></div><div class=bar id=gptbar><i></i></div><div class=stat id=gptstat>—</div></div>
+  <div class=stat id=agree style="margin-top:4px;color:#2e7d5b"></div>
+ </div>
+</div>
+<div id=incoming></div>
+<div class=cols>
+ <div class="col accept"><h3>Accepted <span id=c_accept>0</span></h3><div class=cards id=accept></div></div>
+ <div class="col review"><h3>Human review <span id=c_review>0</span></h3><div class=cards id=review></div></div>
+ <div class="col reject"><h3>Rejected <span id=c_reject>0</span></h3><div class=cards id=reject></div></div>
+</div>
+<dialog id=dlg></dialog>
+<script>
+const LABEL = {products_present:'mug missing', layout:'placement', red_stripes:'stripes', blue_star:'star', blue_handle:'handle shape',
+  has_people:'people', has_text:'text', has_extra_products:'extra product', malformed:'malformed', headline_zone:'headline zone',
+  code_aspect:'format', code_headline_contrast:'contrast', code_mug_gap:'gap', code_zone_free:'zone blocked'};
+const NOTES = new Set(['headline_zone', 'code_headline_contrast']);
+const S = {agree:0, both:0, items:{}, n:0, jev:{k:0, t:0, c:0, t0:0}, gpt:{k:0, t:0, c:0, t0:0}, zone:null, checks:[]};
+const $ = s => document.querySelector(s);
+const P = new URLSearchParams(location.search);
+const on = m => (H[m.kind] || (() => {}))(m);
+const es = P.get('replay') ? {} : new EventSource('/events');
+es.onmessage = e => on(JSON.parse(e.data));
+if (P.get('replay')) fetch('/history').then(r => r.json()).then(ms => ms.forEach(on));
+$('#go').onclick = () => fetch('/start?source=' + $('#src').value + '&n=' + $('#n').value);
+if (P.get('run')) { $('#n').value = P.get('run'); es.onopen = () => { es.onopen = null; $('#go').click(); }; }
+const H = {
+ start(m){ Object.assign(S, {agree:0, both:0, items:{}, n:m.n, jev:{k:0,t:0,c:0,t0:performance.now()}, gpt:{k:0,t:0,c:0,t0:performance.now()}, zone:m.brief.headline_zone, checks:m.checks});
+   ['accept','review','reject'].forEach(c => { $('#'+c).innerHTML=''; $('#c_'+c).textContent=0; }); $('#incoming').innerHTML='';
+   $('#checks').innerHTML = m.checks.map(c => '<span class=chk title="'+c.text.replace(/"/g,'')+'">'+LABEL[c.id]+'</span>').join('') +
+     ['code_aspect','code_headline_contrast','code_mug_gap','code_zone_free'].map(k => '<span class="chk code">'+LABEL[k]+' · code</span>').join(''); lanes(); },
+ banner(m){ S.items[m.id] = {src:m.src, gen:m.generator}; const im = document.createElement('img'); im.src = m.src; im.id = 'in_'+m.id;
+   $('#incoming').prepend(im); },
+ jev(m){ const it = S.items[m.id]; Object.assign(it, {jev:m}); S.jev.k++; S.jev.t += m.latency; S.jev.c += m.cost; lanes();
+   const el = $('#in_'+m.id); if (el) el.remove(); card(m.id); },
+ gpt(m){ const it = S.items[m.id]; it.gpt = m; S.gpt.k++; S.gpt.t += m.latency; S.gpt.c += m.cost; lanes(); if (it.jev) card(m.id); },
+ error(m){ console.warn(m.message); }, done(){},
+};
+function lanes(){ $('#agree').textContent = S.both ? 'Same verdict on ' + S.agree + ' of ' + S.both + ' banners' : '';
+  for (const k of ['jev','gpt']) { const s = S[k], el = (performance.now() - s.t0) / 60000;
+  $('#'+k+'bar i').style.width = (100 * s.k / Math.max(S.n,1)) + '%';
+  $('#'+k+'stat').textContent = s.k + '/' + S.n + ' · ' + (s.k ? (s.t/s.k).toFixed(2) : '–') + ' s/img · $' + (s.c * 1000 / Math.max(s.k,1)).toFixed(3) + ' per 1k'; } }
+function card(id){ const it = S.items[id], v = it.jev.verdict; let el = document.getElementById('card_'+id);
+  if (!el) { el = document.createElement('div'); el.className = 'card'; el.id = 'card_'+id; el.onclick = () => detail(id);
+    $('#'+v).prepend(el); $('#c_'+v).textContent = +$('#c_'+v).textContent + 1; }
+  const [x1,y1,x2,y2] = S.zone, boxes = Object.entries(it.jev.boxes || {}).map(([k,b]) =>
+    '<div class="box '+k+'" style="left:'+b.left*100+'%;top:'+b.top*100+'%;width:'+(b.right-b.left)*100+'%;height:'+(b.bottom-b.top)*100+'%"></div>').join('');
+  const tags = Object.entries(it.jev.checks).filter(([k,c]) => !c.pass || c.unsure).map(([k,c]) => '<span class="tag'+(NOTES.has(k)?' n':c.pass?' u':'')+'">'+(LABEL[k]||k)+(NOTES.has(k)?' · note':'')+'</span>').join('');
+  if (it.gpt && !it.counted) { it.counted = true; S.both++; if (it.gpt.verdict === v) S.agree++; lanes(); }
+  const g = '<span class=vd>Jev <span class='+v+'>'+v+'</span> GPT '+(it.gpt ? '<span class='+it.gpt.verdict+'>'+it.gpt.verdict+'</span>'+
+    (it.gpt.verdict === v ? '<b class=agree>✓</b>' : '<b class=dis>≠</b>') : '<span class=wait>…</span>')+'</span>';
+  const gf = it.gpt ? Object.entries(it.gpt.checks).filter(([k,c]) => !c.pass && !NOTES.has(k)).map(([k]) => LABEL[k]||k) : [];
+  const gtags = gf.length ? '<div style="width:100%;color:#8f2412;font-size:11.5px">GPT flags: '+gf.join(', ')+'</div>' : '';
+  el.innerHTML = '<div class=thumb><img src="'+it.src+'">'+boxes+'<div class=zone style="left:'+x1*100+'%;top:'+y1*100+'%;width:'+(x2-x1)*100+'%;height:'+(y2-y1)*100+'%"></div></div>' +
+    '<div class=meta>'+tags+'<span style="color:#888">'+it.jev.latency+'s</span>'+g+gtags+'</div>'; }
+function fmt(c){ if (!c) return '…'; const a = typeof c.answer === 'boolean' ? (c.answer ? 'yes' : 'no') : c.answer;
+  return '<span class='+(c.pass?'p':'f')+'>'+a+'</span>' + (c.p !== undefined ? ' <small>('+(+c.p).toFixed(2)+')</small>' : ''); }
+function detail(id){ const it = S.items[id], d = $('#dlg');
+  const rows = Object.keys(it.jev.checks).map(k => '<tr><td>'+(LABEL[k]||k)+'</td><td>'+fmt(it.jev.checks[k])+'</td><td>'+(k.startsWith('code_') ? '' : fmt(it.gpt && it.gpt.checks[k]))+'</td></tr>').join('');
+  d.innerHTML = '<img src="'+it.src+'"><div style="padding:12px 16px"><b>'+it.gen+'</b> · Jev: '+it.jev.verdict+(it.gpt ? ' · GPT: '+it.gpt.verdict : '')+
+    '<table><tr><th>check</th><th>Jev (p)</th><th>GPT (self-reported confidence)</th></tr>'+rows+'</table></div>';
+  d.showModal(); d.onclick = () => d.close(); }
+</script>

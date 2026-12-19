@@ -1,0 +1,55 @@
+{
+ "reference": {
+  "reject": 67,
+  "accept": 53
+ },
+ "routed": {
+  "n": 120,
+  "bad_accepted": 6,
+  "good_rejected": 6,
+  "to_review": 12,
+  "exact": 96,
+  "confusion": {
+   "accept->accept": 43,
+   "accept->reject": 6,
+   "accept->review": 4,
+   "reject->accept": 6,
+   "reject->reject": 53,
+   "reject->review": 8
+  },
+  "api_cost_per_banner": 0.000107,
+  "seconds_per_banner": 6.26,
+  "detector_cpu_seconds": 6.07
+ },
+ "jev_code": {
+  "n": 120,
+  "bad_accepted": 13,
+  "good_rejected": 2,
+  "to_review": 13,
+  "exact": 92,
+  "confusion": {
+   "accept->accept": 46,
+   "accept->reject": 2,
+   "accept->review": 5,
+   "reject->accept": 13,
+   "reject->reject": 46,
+   "reject->review": 8
+  },
+  "api_cost_per_banner": 0.000107
+ },
+ "gpt": {
+  "n": 120,
+  "bad_accepted": 1,
+  "good_rejected": 21,
+  "to_review": 0,
+  "exact": 98,
+  "confusion": {
+   "accept->accept": 32,
+   "accept->reject": 21,
+   "reject->accept": 1,
+   "reject->reject": 66
+  },
+  "api_cost_per_banner": 0.006788,
+  "seconds_per_banner": 3.23
+ }
+}

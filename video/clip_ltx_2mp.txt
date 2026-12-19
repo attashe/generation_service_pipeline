@@ -1,0 +1,4 @@
+file 'shots/ltx_walk_final_2_2mp.mp4'
+file 'shots/ltx_sip_final_1_2mp.mp4'
+file 'shots/ltx_face_final_2_2mp.mp4'
+file 'shots/ltx_toast_final_1_2mp.mp4'
